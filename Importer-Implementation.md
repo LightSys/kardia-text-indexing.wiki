@@ -16,4 +16,4 @@ For example, `pdftotext` is used to convert text-based pdf files to plain text. 
 
 ---
 
-Temporary files are used for the output reduce clutter of the file system and to avoid reading in previous versions of a file. In the case of the image importers, however, regular files are stored inside of a temporary directory. When the function is done, that directory and all of its contents are removed from the system.
+Temporary files are used for the output reduce clutter of the file system and to avoid reading in previous versions of a file. In the case of some importers, however, regular files are stored inside of a temporary directory. When the function is done, that directory and all of its contents are removed from the system.
